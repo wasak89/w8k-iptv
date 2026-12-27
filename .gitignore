@@ -1,0 +1,11 @@
+.tools/
+dist/
+.buildResult/
+.DS_Store
+__pycache__/
+node_modules/
+.env*
+*.p12
+*.pem
+*.wgt
+profiles.xml

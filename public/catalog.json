@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "updated": "2026-12-27T20:12:07.695989+00:00",
+  "items": [
+    {
+      "id": "voc-1f2ddfbc-7e8c-5af7-b018-ccdac5b7f5c2",
+      "kind": "live",
+      "title": "40C3: Model Citizens · access",
+      "source": "https://streaming.media.ccc.de/40c3/access",
+      "terms": "https://streaming.media.ccc.de/about/",
+      "status": "approved-personal-player",
+      "country": "DE",
+      "genre": "Conference",
+      "genreAr": "مؤتمرات",
+      "url": "https://cdn.c3voc.de/hls/s1/native_hd.m3u8",
+      "alternatives": [],
+      "expires": "2026-12-30T18:30:00+0100",
+      "epgId": "1f2ddfbc-7e8c-5af7-b018-ccdac5b7f5c2",
+      "programmes": [
+        {
+          "start": 1798400400000,
+          "end": 1798402800000,
+          "title": "How to run an Ebola disease Treatment Center...",
+          "description": "cbro / Dr. med. Christian Brodowski"
+        },
+        {
+          "start": 1798403700000,
+          "end": 1798406100000,
+          "title": "We don't need Mythos, we have Mythos at home - ablating frontier MoE LLM models for security research",
+          "description": "Gabriela Bogk"
+        }
+      ],
+      "quality": "1920x1080, 1024x576"
+    },
+    {
+      "id": "voc-b36c394a-f75a-5c20-9f04-790d25d8144e",
+      "kind": "live",
+      "title": "40C3: Model Citizens · distribute",
+      "source": "https://streaming.media.ccc.de/40c3/distribute",
+      "terms": "https://streaming.media.ccc.de/about/",
+      "status": "approved-personal-player",
+      "country": "DE",
+      "genre": "Conference",
+      "genreAr": "مؤتمرات",
+      "url": "https://cdn.c3voc.de/hls/s2/native_hd.m3u8",
+      "alternatives": [],
+      "expires": "2026-12-30T18:30:00+0100",
+      "epgId": "b36c394a-f75a-5c20-9f04-790d25d8144e",
+      "programmes": [
+        {
+          "start": 1798401000000,
+          "end": 1798404600000,
+          "title": "The chilling effects of US sanctions against Autistici/Inventati",
+          "description": "Maxigas, Koen de Jonge (SynQ), Marleen"
+        },
+        {
+          "start": 1798405500000,
+          "end": 1798407900000,
+          "title": "FORCEDENTRY++: From PDF to iOS Kernel Read/Write with MIE",
+          "description": "Anna Groza (@pwnlambda)"
+        }
+      ],
+      "quality": "1920x1080, 1024x576"
+    },
+    {
+      "id": "voc-fa2ed1b0-f982-59b5-88c5-34f18bfca97d",
+      "kind": "live",
+      "title": "40C3: Model Citizens · fork",
+      "source": "https://streaming.media.ccc.de/40c3/fork",
+      "terms": "https://streaming.media.ccc.de/about/",
+      "status": "approved-personal-player",
+      "country": "DE",
+      "genre": "Conference",
+      "genreAr": "مؤتمرات",
+      "url": "https://cdn.c3voc.de/hls/s3/native_hd.m3u8",
+      "alternatives": [],
+      "expires": "2026-12-30T18:30:00+0100",
+      "epgId": "fa2ed1b0-f982-59b5-88c5-34f18bfca97d",
+      "programmes": [
+        {
+          "start": 1798401300000,
+          "end": 1798402200000,
+          "title": "15 minutes pause",
+          "description": ""
+        },
+        {
+          "start": 1798402200000,
+          "end": 1798404600000,
+          "title": "Hacking the Human Code - Programming Biology, Rewriting Medicine",
+          "description": "Dennis Özcelik"
+        }
+      ],
+      "quality": "1920x1080, 1024x576"
+    },
+    {
+      "id": "voc-ccbea4db-856e-5f8f-9b2a-3876a6614009",
+      "kind": "live",
+      "title": "40C3: Model Citizens · inspect",
+      "source": "https://streaming.media.ccc.de/40c3/inspect",
+      "terms": "https://streaming.media.ccc.de/about/",
+      "status": "approved-personal-player",
+      "country": "DE",
+      "genre": "Conference",
+      "genreAr": "مؤتمرات",
+      "url": "https://cdn.c3voc.de/hls/s4/native_hd.m3u8",
+      "alternatives": [],
+      "expires": "2026-12-30T18:30:00+0100",
+      "epgId": "ccbea4db-856e-5f8f-9b2a-3876a6614009",
+      "programmes": [
+        {
+          "start": 1798401300000,
+          "end": 1798403400000,
+          "title": "35 minutes pause",
+          "description": ""
+        },
+        {
+          "start": 1798403400000,
+          "end": 1798405800000,
+          "title": "what in Goddess’ name is queerfeminist tarot?",
+          "description": "Nora Schön, Nikolaus Kockel"
+        }
+      ],
+      "quality": "1920x1080, 1024x576"
+    },
+    {
+      "id": "voc-ce637ba3-bf74-5fab-b95f-b92a8b0c4903",
+      "kind": "live",
+      "title": "40C3: Model Citizens · modify",
+      "source": "https://streaming.media.ccc.de/40c3/modify",
+      "terms": "https://streaming.media.ccc.de/about/",
+      "status": "approved-personal-player",
+      "country": "DE",
+      "genre": "Conference",
+      "genreAr": "مؤتمرات",
+      "url": "https://cdn.c3voc.de/hls/s5/native_hd.m3u8",
+      "alternatives": [],
+      "expires": "2026-12-30T18:30:00+0100",
+      "epgId": "ce637ba3-bf74-5fab-b95f-b92a8b0c4903",
+      "programmes": [
+        {
+          "start": 1798400400000,
+          "end": 1798402800000,
+          "title": "Gestrickte Subversion - 250 Jahre politisches Stricken in Kriegen, Revolutionen, Aktivismus und Widerstand",
+          "description": "Anke Domscheit-Berg"
+        },
+        {
+          "start": 1798403700000,
+          "end": 1798406100000,
+          "title": "\"RIP AI\": Vom Trauern und Technologien, die es leichter machen sollen",
+          "description": "Manuel Hofmann"
+        }
+      ],
+      "quality": "1920x1080, 1024x576"
+    },
+    {
+      "id": "peach-bbb",
+      "kind": "movie",
+      "title": "Big Buck Bunny",
+      "titleAr": "بيغ باك باني",
+      "description": "A gentle forest rabbit devises a plan to outwit three troublesome rodents.",
+      "descriptionAr": "يضع أرنب الغابة الوديع خطة لمواجهة ثلاثة قوارض مشاكسة.",
+      "year": 2008,
+      "duration": 596,
+      "genre": "Animation",
+      "genreAr": "رسوم متحركة",
+      "language": "zxx",
+      "country": "NL",
+      "credit": "© 2008 Blender Foundation · www.bigbuckbunny.org · CC BY 3.0",
+      "poster": "assets/bunny.jpg",
+      "source": "https://peach.blender.org/download/",
+      "terms": "https://peach.blender.org/about/",
+      "status": "approved",
+      "url": "https://media.w3.org/2010/05/bunny/movie.mp4",
+      "quality": ""
+    }
+  ]
+}

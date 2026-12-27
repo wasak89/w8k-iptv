@@ -1,0 +1,2349 @@
+{
+  "feeds": {
+    "countries/iq.m3u": {
+      "checked": "2026-12-27T20:12:34.354308+00:00",
+      "items": {
+        "ABNsat.iq": {
+          "name": "ABNsat (720p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AVAMedia.iq": {
+          "name": "AVA Media (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AfaqTV.iq": {
+          "name": "Afaq TV",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AfarinBaxcha.iq": {
+          "name": "Afarin Baxcha (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AfarinTV.iq": {
+          "name": "Afarin TV (720p) [Not 24/7]",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlAimmaTV.iq": {
+          "name": "Al-Aimma TV (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlIraqia.iq": {
+          "name": "Al Iraqia (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlIraqiaKurdish.iq": {
+          "name": "Al Iraqia Kurdish (720p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlIraqiaNews.iq": {
+          "name": "Al Iraqia News (720p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlIraqiaSport.iq": {
+          "name": "Al Iraqia Sport (720p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlJanoubTV.iq": {
+          "name": "Al Janoub TV",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlJawadainTV.iq": {
+          "name": "Al-Jawadain TV (1080p) [Not 24/7]",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlNaeemTV.iq": {
+          "name": "Al-Naeem TV",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlRasheedTV.iq": {
+          "name": "Al Rasheed TV (1080p) [Not 24/7]",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlSharqiya.iq": {
+          "name": "Al Sharqiya (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlSharqiyaNews.iq": {
+          "name": "Al Sharqiya News (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlabbassiaTV.iq": {
+          "name": "Alabbassia TV (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlawlaTV.iq": {
+          "name": "Alawla TV (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlghadeerTV.iq": {
+          "name": "Alghadeer TV (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Alquran.iq": {
+          "name": "Alquran (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AmozhgaryTV.iq": {
+          "name": "Amozhgary TV",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AnwarTV2.iq": {
+          "name": "Anwar TV2 (720p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AvarTV.iq": {
+          "name": "Avar TV (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "BeitolAbbasTVChannel.iq": {
+          "name": "BeitolAbbas TV Channel (720p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Channel8.iq": {
+          "name": "Channel8 (720p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "DijlahTV.iq": {
+          "name": "Dijlah TV (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "EmanTv.iq": {
+          "name": "EmanTv (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "FarmodaTV.iq": {
+          "name": "FarmodaTV (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "INews.iq": {
+          "name": "I News (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ImamHusseinTV2.iq": {
+          "name": "Imam Hussein TV 2 (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ImamHusseinTV3.iq": {
+          "name": "Imam Hussein TV 3 (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ImamHusseinTV4.iq": {
+          "name": "Imam Hussein TV 4 (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ImamHusseinTV5.iq": {
+          "name": "Imam Hussein TV 5 (720p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ImamHusseinTV6.iq": {
+          "name": "Imam Hussein TV 6 (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "IraqFuture.iq": {
+          "name": "Iraq Future (480p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "IshtarTV.iq": {
+          "name": "Ishtar TV SD (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "KarbalaDocumentary.iq": {
+          "name": "Karbala Documentary",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "KurdChannel.iq": {
+          "name": "Kurd Channel",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Kurdistan24.iq": {
+          "name": "Kurdistan 24 (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "KurdistanTV.iq": {
+          "name": "Kurdistan TV (720p) [Not 24/7]",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AVAFamily.ir": {
+          "name": "AVA Family (1080p)",
+          "country": "IR",
+          "verification": "awaiting-broadcaster-permission"
+        }
+      }
+    },
+    "languages/ara.m3u": {
+      "checked": "2026-12-27T20:12:34.590140+00:00",
+      "items": {
+        "ABNsat.iq": {
+          "name": "ABNsat (720p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AfaqTV.iq": {
+          "name": "Afaq TV",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlAimmaTV.iq": {
+          "name": "Al-Aimma TV (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlIraqia.iq": {
+          "name": "Al Iraqia (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlIraqiaNews.iq": {
+          "name": "Al Iraqia News (720p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlIraqiaSport.iq": {
+          "name": "Al Iraqia Sport (720p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlJanoubTV.iq": {
+          "name": "Al Janoub TV",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlJawadainTV.iq": {
+          "name": "Al-Jawadain TV (1080p) [Not 24/7]",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlNaeemTV.iq": {
+          "name": "Al-Naeem TV",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlRasheedTV.iq": {
+          "name": "Al Rasheed TV (1080p) [Not 24/7]",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlSharqiya.iq": {
+          "name": "Al Sharqiya (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlSharqiyaNews.iq": {
+          "name": "Al Sharqiya News (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlabbassiaTV.iq": {
+          "name": "Alabbassia TV (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlawlaTV.iq": {
+          "name": "Alawla TV (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlghadeerTV.iq": {
+          "name": "Alghadeer TV (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Alquran.iq": {
+          "name": "Alquran (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AnwarTV2.iq": {
+          "name": "Anwar TV2 (720p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "BeitolAbbasTVChannel.iq": {
+          "name": "BeitolAbbas TV Channel (720p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Channel8.iq": {
+          "name": "Channel8 (720p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "DijlahTV.iq": {
+          "name": "Dijlah TV (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "INews.iq": {
+          "name": "I News (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ImamHusseinTV2.iq": {
+          "name": "Imam Hussein TV 2 (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "IraqFuture.iq": {
+          "name": "Iraq Future (480p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "IshtarTV.iq": {
+          "name": "Ishtar TV SD (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "KarbalaDocumentary.iq": {
+          "name": "Karbala Documentary",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "KurdistanTV.iq": {
+          "name": "Kurdistan TV (720p) [Not 24/7]",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Kurdsat.iq": {
+          "name": "Kurdsat (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "KurdsatNews.iq": {
+          "name": "Kurdsat News (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MBCIraq.iq": {
+          "name": "MBC Iraq (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MahdawiounTV.iq": {
+          "name": "MahdawiounTV (1080p) [Geo-blocked]",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ManuChat.iq": {
+          "name": "Manu Chat",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MarjaeyatTVArabic.iq": {
+          "name": "Marjaeyat TV Arabic (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "SamarraTV.iq": {
+          "name": "Samarra TV (720p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ShamsTV.iq": {
+          "name": "Shams TV (Iraq) (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "UTV.iq": {
+          "name": "UTV (Iraq) (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ZagrosTV.iq": {
+          "name": "Zagros TV (Iraq) (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AghapyTV.eg": {
+          "name": "Aghapy TV (1080p) [Not 24/7]",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlGhadTV.eg": {
+          "name": "Al Ghad TV (1080p)",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlKaheraWalNas.eg": {
+          "name": "Al Kahera Wal Nas (576p)",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlKaheraWalNas2.eg": {
+          "name": "Al Kahera Wal Nas 2 (576p)",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlMasriyah.eg": {
+          "name": "Al Masriyah (1080p)",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlQaheraNews.eg": {
+          "name": "Al Qahera News (1080p)",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlfathSonnahTV.eg": {
+          "name": "Alfath Sonnah TV (1080p)",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "CBC.eg": {
+          "name": "CBC (Egypt) (1080p)",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "CBCDrama.eg": {
+          "name": "CBC Drama (1080p)",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "CBCSofra.eg": {
+          "name": "CBC Sofra (1080p)",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "CopticTV.eg": {
+          "name": "Coptic TV (720p) [Not 24/7]",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "DMC.eg": {
+          "name": "DMC (1080p)",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "DMCDrama.eg": {
+          "name": "DMC Drama (1080p)",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ElRadio9090FM.eg": {
+          "name": "El Radio 9090 FM (480p)",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ExtraLive.eg": {
+          "name": "Extra Live (1080p)",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ExtraNews.eg": {
+          "name": "Extra News (1080p)",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "HyaTV.eg": {
+          "name": "Hya TV (1080p)",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "KoogiTV.eg": {
+          "name": "Koogi TV (1080p)",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MBC1Egypt.eg": {
+          "name": "MBC 1 Egypt (1080p)",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MBCMasr.eg": {
+          "name": "MBC Masr (1080p)",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MBCMasr2.eg": {
+          "name": "MBC Masr 2 (1080p)",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Mazzika.eg": {
+          "name": "Mazzika (576p)",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MixBelAraby.eg": {
+          "name": "Mix Bel Araby (1080p)",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MixHollywood.eg": {
+          "name": "Mix Hollywood (1080p)",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MixOne.eg": {
+          "name": "Mix One (1080p)",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "NileDrama.eg": {
+          "name": "Nile Drama (576p)",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "NogoumFMTV.eg": {
+          "name": "NogoumFMTV (672p) [Not 24/7]",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "RotanaCinemaEgypt.eg": {
+          "name": "Rotana Cinema Egypt (1080p) [Geo-blocked]",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "TeN.eg": {
+          "name": "TeN (576p)",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "WatanTV.eg": {
+          "name": "Watan TV (1080p)",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "316Channel.sa": {
+          "name": "3.16 Channel (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AbdulmajeedAbdullah.sa": {
+          "name": "Abdulmajeed Abdullah (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Aflam.sa": {
+          "name": "Aflam (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlAlamAlYawm.sa": {
+          "name": "Al Alam Al Yawm",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlEkhbariya.sa": {
+          "name": "Al Ekhbariya (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlHadath.sa": {
+          "name": "Al Hadath (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlQuranAlKareemTV.sa": {
+          "name": "Al Quran Al Kareem TV (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlResalah.sa": {
+          "name": "Al Resalah (1080p) [Geo-blocked]",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlRiyadhRadio.sa": {
+          "name": "Al Riyadh Radio (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlSaudiya.sa": {
+          "name": "Al Saudiya (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlSaudiyaAlaan.sa": {
+          "name": "Al Saudiya Alaan (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlSunnahAlNabawiyahTV.sa": {
+          "name": "Al Sunnah Al Nabawiyah TV (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlkhuzamaRadio.sa": {
+          "name": "Alkhuzama Radio (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlwesamTV.sa": {
+          "name": "Alwesam TV (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AsharqDiscovery.sa": {
+          "name": "Asharq Discovery (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AsharqDocumentary.sa": {
+          "name": "Asharq Documentary (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AsharqNews.sa": {
+          "name": "Asharq News (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AsharqRadio.sa": {
+          "name": "Asharq Radio (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AtfalMawahebTV.sa": {
+          "name": "Atfal & Mawaheb TV (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "BabAlHara.sa": {
+          "name": "Bab Al Hara (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "BigTimePlus.sa": {
+          "name": "Big Time Plus (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "DrPalTV.sa": {
+          "name": "Dr Pal TV (720p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Fairuz.sa": {
+          "name": "Fairuz (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "HolyQuranRadio.sa": {
+          "name": "Holy Quran Radio (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "IqraaAfricaEurope.sa": {
+          "name": "Iqraa Africa & Europe (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "IqraaArabic.sa": {
+          "name": "Iqraa Arabic (1080p) [Not 24/7]",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "IqraaQuran.sa": {
+          "name": "Iqraa Quran (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "JeddahRadio.sa": {
+          "name": "Jeddah Radio (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "KSASports1.sa": {
+          "name": "KSA Sports 1 (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "KSASports2.sa": {
+          "name": "KSA Sports 2 (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "KSASports3.sa": {
+          "name": "KSA Sports 3 (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "KSASports4.sa": {
+          "name": "KSA Sports 4 (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "LBC.sa": {
+          "name": "LBC (576p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MBCMasrDrama.sa": {
+          "name": "MBC Masr Drama (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MBCMax.sa": {
+          "name": "MBC Max (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MBCMood.sa": {
+          "name": "MBC Mood (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MBCPlusDrama.sa": {
+          "name": "MBC+ Drama (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MajidAlMohandis.sa": {
+          "name": "Majid Al Mohandis (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MakkahTV.sa": {
+          "name": "Makkah TV (576p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Maraya.sa": {
+          "name": "Maraya (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AjmanTV.ae": {
+          "name": "Ajman TV (1080p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlArabiyaBusiness.ae": {
+          "name": "Al Arabiya Business (1080p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlArabiyaPrograms.ae": {
+          "name": "Al Arabiya Programs (1280p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlMashhad.ae": {
+          "name": "Al Mashhad (1080p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlQamarTV.ae": {
+          "name": "Al Qamar TV (1080p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlSafwa.ae": {
+          "name": "Al Safwa (540p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlShallalTV.ae": {
+          "name": "Al Shallal TV (1080p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlSharqiyaMinKabla.ae": {
+          "name": "Al Sharqiya Min Kabla (1080p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlWoustaTV.ae": {
+          "name": "Al Wousta TV (1080p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlYaumTV.ae": {
+          "name": "Al Yaum TV (1080p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlYawm.ae": {
+          "name": "Al Yawm (720p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Alarabiya.ae": {
+          "name": "Alarabiya (1080p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "CNBCArabiya.ae": {
+          "name": "CNBC Arabiya (1080p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "CartoonNetworkArabic.ae": {
+          "name": "Cartoon Network Arabic",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Cinema1.ae": {
+          "name": "Cinema 1 (540p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Cinema2.ae": {
+          "name": "Cinema 2 (540p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "DubaiTVInternational.ae": {
+          "name": "Dubai TV International (1080p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Fann.ae": {
+          "name": "Fann (1080p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Fatafeat.ae": {
+          "name": "Fatafeat (720p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "FujairahTV.ae": {
+          "name": "Fujairah TV (720p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MBC1.ae": {
+          "name": "MBC 1 (1080p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MBC2.ae": {
+          "name": "MBC 2 (1080p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MBC3.ae": {
+          "name": "MBC 3 (1080p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MBC4.ae": {
+          "name": "MBC 4 (1080p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MBC5.ae": {
+          "name": "MBC 5 (1080p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MBCAction.ae": {
+          "name": "MBC Action (1080p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MBCBollywood.ae": {
+          "name": "MBC Bollywood (1080p) [Geo-blocked]",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MBCDrama.ae": {
+          "name": "MBC Drama (United Arab Emirates) (1080p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MBCPlusEtisalat.ae": {
+          "name": "MBC+ Etisalat (720p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MBCPlusVariety.ae": {
+          "name": "MBC+ Variety (1080p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "NickJrArabia.ae": {
+          "name": "Nick Jr. Arabia (1080p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "NickelodeonArabia.ae": {
+          "name": "Nickelodeon Arabia (1080i)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "NicktoonsArabia.ae": {
+          "name": "Nicktoons Arabia (1080i)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "OSNFamily.ae": {
+          "name": "OSN Family (1080p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "OSNYahala.ae": {
+          "name": "OSN Yahala (1080p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "OSNYahalaBilArabi.ae": {
+          "name": "OSN Yahala Bil Arabi (1080p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Pulse95Radio.ae": {
+          "name": "Pulse95 Radio (1080p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Sharjah2.ae": {
+          "name": "Sharjah 2 (1080p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "SharjahRadio.ae": {
+          "name": "Sharjah Radio (1080p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "SharjahRadioQuran.ae": {
+          "name": "Sharjah Radio Quran (1080p)",
+          "country": "AE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlBawadiTV.kw": {
+          "name": "Al-Bawadi TV (720p)",
+          "country": "KW",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlraiTV.kw": {
+          "name": "Alrai TV (1080p)",
+          "country": "KW",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlshahedTV.kw": {
+          "name": "Alshahed TV (1080p)",
+          "country": "KW",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Ch4TeenDocumentary.kw": {
+          "name": "Ch4Teen Documentary (1080p)",
+          "country": "KW",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "KTV1.kw": {
+          "name": "KTV 1 (1080p)",
+          "country": "KW",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "KTVAlQurain.kw": {
+          "name": "KTV Al Qurain (1080p)",
+          "country": "KW",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "KTVArabe.kw": {
+          "name": "KTV Arabe (1080p)",
+          "country": "KW",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "KTVEthraa.kw": {
+          "name": "KTV Ethraa (1080p)",
+          "country": "KW",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "KTVNews.kw": {
+          "name": "KTV News (1080p)",
+          "country": "KW",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "KTVSport.kw": {
+          "name": "KTV Sport (1080p)",
+          "country": "KW",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "KTVSportPlus.kw": {
+          "name": "KTV Sport Plus (1080p)",
+          "country": "KW",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MarinaTV.kw": {
+          "name": "Marina TV (1080p)",
+          "country": "KW",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "RitmuTV.kw": {
+          "name": "Ritmu TV",
+          "country": "KW",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "BahrainInternational.bh": {
+          "name": "Bahrain International (1080p)",
+          "country": "BH",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "BahrainQuran.bh": {
+          "name": "Bahrain Quran (720p) [Not 24/7]",
+          "country": "BH",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "BahrainSports1.bh": {
+          "name": "Bahrain Sports 1 (720p) [Not 24/7]",
+          "country": "BH",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "BahrainSports2.bh": {
+          "name": "Bahrain Sports 2 (720p) [Not 24/7]",
+          "country": "BH",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "BahrainTV.bh": {
+          "name": "Bahrain TV (1080p)",
+          "country": "BH",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlArabyTV.qa": {
+          "name": "Al Araby TV (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlArabyTV2.qa": {
+          "name": "Al Araby TV 2 (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlJazeera.qa": {
+          "name": "Al Jazeera (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlJazeera2.qa": {
+          "name": "Al Jazeera 2 (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlJazeeraDocumentary.qa": {
+          "name": "Al Jazeera Documentary (1080p) [Geo-blocked]",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlJazeeraMubasher.qa": {
+          "name": "Al Jazeera Mubasher (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlJazeeraMubasher24.qa": {
+          "name": "Al Jazeera Mubasher 24 (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlJazeeraMubasherBroadcast2.qa": {
+          "name": "Al Jazeera Mubasher Broadcast 2 (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlMaarefTV.qa": {
+          "name": "Al Maaref TV (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlRayyanOldTV.qa": {
+          "name": "Al Rayyan Old TV (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlRayyanTV.qa": {
+          "name": "Al Rayyan TV (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlkassEight.qa": {
+          "name": "Alkass Eight (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlkassFive.qa": {
+          "name": "Alkass Five (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlkassFour.qa": {
+          "name": "Alkass Four (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlkassNine.qa": {
+          "name": "Alkass Nine (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlkassOne.qa": {
+          "name": "Alkass One (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlkassSHOOF.qa": {
+          "name": "Alkass SHOOF (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlkassSHOOF2.qa": {
+          "name": "Alkass SHOOF 2 (720p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlkassSHOOF3.qa": {
+          "name": "Alkass SHOOF 3 (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlkassSeven.qa": {
+          "name": "Alkass Seven (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlkassSix.qa": {
+          "name": "Alkass Six (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlkassTen.qa": {
+          "name": "Alkass Ten (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlkassThree.qa": {
+          "name": "Alkass Three (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlkassTwo.qa": {
+          "name": "Alkass Two (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Baraem.qa": {
+          "name": "Baraem (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "JeemTV.qa": {
+          "name": "JeemTV (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "LibyaAlAhrarTV.qa": {
+          "name": "Libya Al Ahrar TV (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "QBC.qa": {
+          "name": "QBC (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "QatarTVTheHolyQuran.qa": {
+          "name": "Qatar TV The Holy Quran (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "QatarTelevision.qa": {
+          "name": "Qatar Television (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "QatarTelevision2.qa": {
+          "name": "Qatar Television 2 (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "beIN4K.qa": {
+          "name": "beIN 4K (2160p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "beINDrama1.qa": {
+          "name": "beIN Drama 1 (720p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "beINGourmet.qa": {
+          "name": "beIN Gourmet (720p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "beINMovies1Premiere.qa": {
+          "name": "beIN Movies 1 Premiere (720p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "beINMovies2Action.qa": {
+          "name": "beIN Movies 2 Action (720p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "beINMovies3Drama.qa": {
+          "name": "beIN Movies 3 Drama (720p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "beINMovies4Family.qa": {
+          "name": "beIN Movies 4 Family (720p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "beINSeries1.qa": {
+          "name": "beIN Series 1 (720p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "beINSeries2.qa": {
+          "name": "beIN Series 2 (720p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlistiqamaTV.om": {
+          "name": "Alistiqama TV (576p)",
+          "country": "OM",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "OmanSportsTV.om": {
+          "name": "Oman Sports TV (1080p) [Not 24/7]",
+          "country": "OM",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "OmanTV.om": {
+          "name": "Oman TV (1080p)",
+          "country": "OM",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "OmanTVCultural.om": {
+          "name": "Oman TV Cultural (1080p)",
+          "country": "OM",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "OmanTVMubashir.om": {
+          "name": "Oman TV Mubashir (1080p)",
+          "country": "OM",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ALWifakNewsTV.lb": {
+          "name": "ALWifak News TV (720p)",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AghaniAghaniTV.lb": {
+          "name": "Aghani Aghani TV (1080p)",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlImanTV.lb": {
+          "name": "Al-Iman TV (Lebanon) (240p) [Not 24/7]",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlIttihadTV.lb": {
+          "name": "Al Ittihad TV (552p) [Not 24/7]",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlJadeed.lb": {
+          "name": "Al Jadeed (1080p)",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlManar.lb": {
+          "name": "Al-Manar (576p) [Not 24/7]",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlMayadeenTV.lb": {
+          "name": "Al Mayadeen TV (576p)",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ArabicaTV.lb": {
+          "name": "Arabica TV (720p)",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "CharityTV.lb": {
+          "name": "Charity TV (1080p)",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "FutureTV.lb": {
+          "name": "Future TV (1080p)",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "LBCInternational.lb": {
+          "name": "LBC International (1080p)",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "LanaTV.lb": {
+          "name": "Lana TV (576p)",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MTVLebanon.lb": {
+          "name": "MTV Lebanon (1080p)",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "NabaaTV.lb": {
+          "name": "Nabaa TV (720p) [Not 24/7]",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "NourAlKoddass.lb": {
+          "name": "Nour Al Koddass (406p) [Not 24/7]",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "NourAlSharq.lb": {
+          "name": "Nour Al Sharq (576p)",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "NourElShabeb.lb": {
+          "name": "Nour El Shabeb (720p)",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "NourMariam.lb": {
+          "name": "Nour Mariam (576p)",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Noursat.lb": {
+          "name": "Noursat (576p)",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "OTV.lb": {
+          "name": "OTV (Lebanon) (1080p)",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "OneFM.lb": {
+          "name": "OneFM (720p) [Not 24/7]",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "OneTV.lb": {
+          "name": "One TV (Lebanon) (720p) [Not 24/7]",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "PalestineAlYawm.lb": {
+          "name": "Palestine Al Yawm (720p)",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "RedTVLebanon.lb": {
+          "name": "Red TV Lebanon (1080p)",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "SensesTV.lb": {
+          "name": "Senses TV (1080p)",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "TahaTV.lb": {
+          "name": "Taha TV (576p)",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "TeleLiban.lb": {
+          "name": "Tele Liban (720p) [Not 24/7]",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "UNews.lb": {
+          "name": "UNews (1080p)",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "VoiceofLebanon.lb": {
+          "name": "Voice of Lebanon (1080p)",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "mfm.lb": {
+          "name": "mfm (1080p)",
+          "country": "LB",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlSouriyaTV.sy": {
+          "name": "Al-Souriya TV (1080p)",
+          "country": "SY",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlalamNewsChannelSyria.sy": {
+          "name": "Alalam News Channel Syria (1080p)",
+          "country": "SY",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlikhbariaSyria.sy": {
+          "name": "Alikhbaria Syria (1080p)",
+          "country": "SY",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Althania.sy": {
+          "name": "Althania (1080p)",
+          "country": "SY",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "HalabTodayTV.sy": {
+          "name": "Halab Today TV (1080p)",
+          "country": "SY",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Prime.sy": {
+          "name": "Prime (Syria) (1080p)",
+          "country": "SY",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "RojavaTV.sy": {
+          "name": "Rojava TV (1080p)",
+          "country": "SY",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "RonahiTV.sy": {
+          "name": "Ronahi TV (1080p)",
+          "country": "SY",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "SyriaTV.sy": {
+          "name": "Syria TV (1080p)",
+          "country": "SY",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "SyrianNewsChannel.sy": {
+          "name": "Syrian News Channel (1080p)",
+          "country": "SY",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "WelatTV.sy": {
+          "name": "Welat TV (1080i)",
+          "country": "SY",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "2M.ma": {
+          "name": "2M (576p)",
+          "country": "MA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "2MMENA.ma": {
+          "name": "2M MENA (576p)",
+          "country": "MA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "2MMonde.ma": {
+          "name": "2M Monde HD (540p)",
+          "country": "MA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AflamTV.ma": {
+          "name": "Aflam TV (720p)",
+          "country": "MA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlMaghribia.ma": {
+          "name": "Al Maghribia (1080p)",
+          "country": "MA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Arryadia.ma": {
+          "name": "Arryadia (720p)",
+          "country": "MA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ChadaTV.ma": {
+          "name": "Chada TV (720p)",
+          "country": "MA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "LaayouneTV.ma": {
+          "name": "Laayoune TV (720p)",
+          "country": "MA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Medi1TVArabic.ma": {
+          "name": "Medi1TV Arabic (1080p)",
+          "country": "MA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Medi1TVMaghreb.ma": {
+          "name": "Medi1TV Maghreb (1080p)",
+          "country": "MA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "StoryChannelTV.ma": {
+          "name": "StoryChannel TV (720p)",
+          "country": "MA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "TamazightTV.ma": {
+          "name": "Tamazight TV (576p)",
+          "country": "MA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "TeleMaroc.ma": {
+          "name": "Tele Maroc (1080p)",
+          "country": "MA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "4KidsTV.dz": {
+          "name": "4Kids TV (1080p)",
+          "country": "DZ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AL24News.dz": {
+          "name": "AL24 News",
+          "country": "DZ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AmouYazidTV.dz": {
+          "name": "Amou Yazid TV (576p)",
+          "country": "DZ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "BahiaTV.dz": {
+          "name": "Bahia TV (1080p)",
+          "country": "DZ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "CNA.dz": {
+          "name": "CNA (Algeria) (360p) [Not 24/7]",
+          "country": "DZ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "EchoroukNews.dz": {
+          "name": "Echorouk News (1080p)",
+          "country": "DZ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "EchoroukTV.dz": {
+          "name": "Echorouk TV (1080p)",
+          "country": "DZ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ElBiladTV.dz": {
+          "name": "El Bilad TV (1080p)",
+          "country": "DZ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ElHayatTV.dz": {
+          "name": "El Hayat TV (1080p)",
+          "country": "DZ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ElHeddafTV.dz": {
+          "name": "El-Heddaf TV (1080p)",
+          "country": "DZ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ElwataniaTV.dz": {
+          "name": "Elwatania TV (1080i)",
+          "country": "DZ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "EnnaharTV.dz": {
+          "name": "Ennahar TV (1080p)",
+          "country": "DZ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "OneTV.dz": {
+          "name": "One TV (Algeria) (1080p)",
+          "country": "DZ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "TV1.dz": {
+          "name": "TV1 (Algeria) (720p)",
+          "country": "DZ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "TV2.dz": {
+          "name": "TV2 (Algeria) (1080p)",
+          "country": "DZ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "TV3.dz": {
+          "name": "TV3 (Algeria) (1080p)",
+          "country": "DZ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlInsenTV.tn": {
+          "name": "Al Insen TV (576p)",
+          "country": "TN",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AttessiaTV.tn": {
+          "name": "Attessia TV (576p)",
+          "country": "TN",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ElWatania1.tn": {
+          "name": "El Watania 1 (1080i)",
+          "country": "TN",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ElWatania2.tn": {
+          "name": "El Watania 2 (1080i)",
+          "country": "TN",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ElhiwarEttounsiTV.tn": {
+          "name": "Elhiwar Ettounsi TV (720p)",
+          "country": "TN",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ElyssaTV.tn": {
+          "name": "Elyssa TV (1080p)",
+          "country": "TN",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "HannibalTV.tn": {
+          "name": "Hannibal TV (720p)",
+          "country": "TN",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MosaiqueFM.tn": {
+          "name": "Mosaique FM (1080p)",
+          "country": "TN",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "NessmaElJadida.tn": {
+          "name": "Nessma El Jadida (720p)",
+          "country": "TN",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "TelvzaTV.tn": {
+          "name": "Telvza TV (720p)",
+          "country": "TN",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "TunisnaTV.tn": {
+          "name": "Tunisna TV (576p)",
+          "country": "TN",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlMasarTV.ly": {
+          "name": "Al Masar TV (576p)",
+          "country": "LY",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "LibyaAlWataniya.ly": {
+          "name": "Libya Al Wataniya (360p)",
+          "country": "LY",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "TanasuhTV.ly": {
+          "name": "Tanasuh TV (1080p)",
+          "country": "LY",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "WasatTV.ly": {
+          "name": "Wasat TV (1080p)",
+          "country": "LY",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AjyalTV.ps": {
+          "name": "Ajyal TV (720p)",
+          "country": "PS",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlMadina.ps": {
+          "name": "Al Madina (720p)",
+          "country": "PS",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlNajahNews.ps": {
+          "name": "Al Najah News (720p)",
+          "country": "PS",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "FajerTV1.ps": {
+          "name": "Fajer TV 1 (1080p)",
+          "country": "PS",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "FalastiniTV.ps": {
+          "name": "Falastini TV (1080p)",
+          "country": "PS",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "HolyQuranRadioNablus.ps": {
+          "name": "Holy Quran Radio Nablus (720p)",
+          "country": "PS",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "KolalnasTV.ps": {
+          "name": "Kolalnas TV",
+          "country": "PS",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MaanTV.ps": {
+          "name": "Ma'an TV (720p)",
+          "country": "PS",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MusawaChannel.ps": {
+          "name": "Musawa Channel (1080p) [Not 24/7]",
+          "country": "PS",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "NablusTV.ps": {
+          "name": "Nablus TV (720p) [Not 24/7]",
+          "country": "PS",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "PalestineEdu.ps": {
+          "name": "Palestine Edu (1080p)",
+          "country": "PS",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "PalestineMubasher.ps": {
+          "name": "Palestine Mubasher (1080p)",
+          "country": "PS",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "PalestineSatelliteChannel.ps": {
+          "name": "Palestine Satellite Channel (1080p)",
+          "country": "PS",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "PalestineToday.ps": {
+          "name": "Palestine Today (480p) [Geo-blocked]",
+          "country": "PS",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "RadioAlbaladTV.ps": {
+          "name": "Radio Albalad TV (720p)",
+          "country": "PS",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "RajeenTV.ps": {
+          "name": "Rajeen TV (1080p) [Not 24/7]",
+          "country": "PS",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "SerajTV.ps": {
+          "name": "Seraj TV (1080i)",
+          "country": "PS",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ShababFM.ps": {
+          "name": "Shabab FM (720p) [Not 24/7]",
+          "country": "PS",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "WatarTV.ps": {
+          "name": "Watar TV (720p) [Not 24/7]",
+          "country": "PS",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "WattanTV.ps": {
+          "name": "Wattan TV (720p)",
+          "country": "PS",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MissionAsia.au": {
+          "name": "Mission Asia (1080p)",
+          "country": "AU",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "VilayetTV.az": {
+          "name": "Vilayet TV",
+          "country": "AZ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "CGTNArabic.cn": {
+          "name": "CGTN Arabic (1080p)",
+          "country": "CN",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "CloseUpChina.cn": {
+          "name": "Close-Up China (1080p)",
+          "country": "CN",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Sat7Arabic.cy": {
+          "name": "Sat 7 Arabic (240p)",
+          "country": "CY",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Sat7Kids.cy": {
+          "name": "Sat 7 Kids (1080p)",
+          "country": "CY",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "DW.de": {
+          "name": "DW Arabic (1080p)",
+          "country": "DE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "RASDTV.eh": {
+          "name": "RASD TV (1080i)",
+          "country": "EH",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ERiTV1.er": {
+          "name": "ERi-TV 1 (576p)",
+          "country": "ER",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "BerbereTV.fr": {
+          "name": "Berbere TV (1080p)",
+          "country": "FR",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "France24.fr": {
+          "name": "France 24 Arabic (1080p)",
+          "country": "FR",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "HalaTV.il": {
+          "name": "Hala TV (1080p) [Not 24/7]",
+          "country": "IL",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Makan33.il": {
+          "name": "Makan 33 (1080p)",
+          "country": "IL",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "i24NEWSArabic.il": {
+          "name": "i24NEWS Arabic (1080p)",
+          "country": "IL",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlWilayah.ir": {
+          "name": "Al Wilayah (720p)",
+          "country": "IR",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AsilTV.ir": {
+          "name": "Asil TV (576p)",
+          "country": "IR",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AssiratTV.ir": {
+          "name": "Assirat TV (576p)",
+          "country": "IR",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "HabibTV.ir": {
+          "name": "Habib TV (720p)",
+          "country": "IR",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Palestinetv.ir": {
+          "name": "Palestinetv (720p)",
+          "country": "IR",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "iFilmArabic.ir": {
+          "name": "iFilm Arabic",
+          "country": "IR",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlMamlakaTV.jo": {
+          "name": "Al Mamlaka TV (1080p)",
+          "country": "JO",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlerthAlnabawiChannel.jo": {
+          "name": "Alerth Alnabawi Channel (576p)",
+          "country": "JO",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlhaqeqaAldawlia.jo": {
+          "name": "Alhaqeqa Aldawlia (1080p) [Not 24/7]",
+          "country": "JO",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AltaghierTV.jo": {
+          "name": "Altaghier TV (1080p)",
+          "country": "JO",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AmmanTV.jo": {
+          "name": "Amman TV (1080p)",
+          "country": "JO",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "JordanArchive.jo": {
+          "name": "Jordan Archive (1080p)",
+          "country": "JO",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "JordanComedy.jo": {
+          "name": "Jordan Comedy (1080p)",
+          "country": "JO",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "JordanDrama.jo": {
+          "name": "Jordan Drama (1080p)",
+          "country": "JO",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "JordanKitchen.jo": {
+          "name": "Jordan Kitchen (1080p)",
+          "country": "JO",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "JordanSongs.jo": {
+          "name": "Jordan Songs (1080p)",
+          "country": "JO",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "JordanSport.jo": {
+          "name": "Jordan Sport (1080p) [Geo-blocked]",
+          "country": "JO",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "JordanTV.jo": {
+          "name": "Jordan TV (1080p)",
+          "country": "JO",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "JordanTourism.jo": {
+          "name": "Jordan Tourism (1080p)",
+          "country": "JO",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "KaifaTV.jo": {
+          "name": "Kaifa TV (576p)",
+          "country": "JO",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MelodyFM.jo": {
+          "name": "Melody FM (720p) [Not 24/7]",
+          "country": "JO",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "RadioFannJordanStudio.jo": {
+          "name": "Radio Fann Jordan Studio (1080p) [Not 24/7]",
+          "country": "JO",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "RadioYaqeenJordanCityView.jo": {
+          "name": "Radio Yaqeen Jordan City View (1080p) [Not 24/7]",
+          "country": "JO",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "RotanaRadioJordanStudio.jo": {
+          "name": "Rotana Radio Jordan Studio (1080p) [Not 24/7]",
+          "country": "JO",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "RotanaTarabJordanCityView.jo": {
+          "name": "Rotana Tarab Jordan City View (720p) [Not 24/7]",
+          "country": "JO",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ArirangTV.kr": {
+          "name": "Arirang TV (1080p)",
+          "country": "KR",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Sahara24.mr": {
+          "name": "Sahara 24 (1080p)",
+          "country": "MR",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "LoveWorldArabic.ng": {
+          "name": "LoveWorld Arabic (360p)",
+          "country": "NG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "GodStandsKidsClubTV.pk": {
+          "name": "God Stands Kids Club TV Arabic",
+          "country": "PK",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "GodStandsTV.pk": {
+          "name": "God Stands TV Arabic",
+          "country": "PK",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "RTArabic.ru": {
+          "name": "RT Arabic (1080p) [Geo-blocked]",
+          "country": "RU",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlAlamiya2.sd": {
+          "name": "Al Alamiya 2",
+          "country": "SD",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlzargaTV.sd": {
+          "name": "Alzarga TV (1080p)",
+          "country": "SD",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "DabangaTV.sd": {
+          "name": "Dabanga TV (1080p)",
+          "country": "SD",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "SudanTV.sd": {
+          "name": "Sudan TV (576p)",
+          "country": "SD",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "TaybaTV.sd": {
+          "name": "Tayba TV (576p)",
+          "country": "SD",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MiracleChannel.se": {
+          "name": "Miracle Channel (1080p)",
+          "country": "SE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "SSBCTV.ss": {
+          "name": "SSBC TV (1080p)",
+          "country": "SS",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "TeleTchad.td": {
+          "name": "Tele Tchad (1080p)",
+          "country": "TD",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Turkmenistan.tm": {
+          "name": "Turkmenistan (406p) [Not 24/7]",
+          "country": "TM",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlRafidainTV.tr": {
+          "name": "Al-Rafidain TV (720p) [Not 24/7]",
+          "country": "TR",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlmahriahTV.tr": {
+          "name": "Almahriah TV (576p)",
+          "country": "TR",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ElsharqTV.tr": {
+          "name": "Elsharq TV (1080p) [Not 24/7]",
+          "country": "TR",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MekameleenTV.tr": {
+          "name": "Mekameleen TV (1080p)",
+          "country": "TR",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MojTV.tr": {
+          "name": "Moj TV (1080p)",
+          "country": "TR",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "TRTArabi.tr": {
+          "name": "TRT Arabi (1080p) [Not 24/7]",
+          "country": "TR",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ThaqalaynTV.tr": {
+          "name": "Thaqalayn TV (480p)",
+          "country": "TR",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AfghanistanInternational.uk": {
+          "name": "Afghanistan International (720p)",
+          "country": "UK",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlHiwarTV.uk": {
+          "name": "Al Hiwar TV (1080p) [Not 24/7]",
+          "country": "UK",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "BBCArabic.uk": {
+          "name": "BBC Arabic (720p)",
+          "country": "UK",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "BabyTV.uk": {
+          "name": "BabyTV MENA (720p)",
+          "country": "UK",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "CartoonitoMENA.uk": {
+          "name": "Cartoonito MENA (720p)",
+          "country": "UK",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "DisneyChannelEMEA.uk": {
+          "name": "Disney Channel EMEA (576p)",
+          "country": "UK",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "HalaLondon.uk": {
+          "name": "Hala London (1080p)",
+          "country": "UK",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "LuaLuaTV.uk": {
+          "name": "LuaLua TV (1080p)",
+          "country": "UK",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MTA1World.uk": {
+          "name": "MTA1 World (720p)",
+          "country": "UK",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MTA2Europe.uk": {
+          "name": "MTA2 Europe (720p)",
+          "country": "UK",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MTA3AlArabia.uk": {
+          "name": "MTA3 Al-Arabia (1080p)",
+          "country": "UK",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MTA6Asia.uk": {
+          "name": "MTA6 Asia (1080p)",
+          "country": "UK",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MTA7Asia.uk": {
+          "name": "MTA7 Asia (1080p)",
+          "country": "UK",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MasterChefsAcademyTV.uk": {
+          "name": "Master Chefs Academy TV (720p)",
+          "country": "UK",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "NationalGeographicMiddleEast.uk": {
+          "name": "National Geographic Middle East (540p)",
+          "country": "UK",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "SafeerTV.uk": {
+          "name": "Safeer TV (1080p)",
+          "country": "UK",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "TakbeerTV.uk": {
+          "name": "Takbeer TV (720p)",
+          "country": "UK",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ATVSat.us": {
+          "name": "ATVSat (1080p) [Not 24/7]",
+          "country": "US",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlFadyTV.us": {
+          "name": "Al-Fady TV (1080p) [Not 24/7]",
+          "country": "US",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlHayatTV.us": {
+          "name": "Al Hayat TV (720p)",
+          "country": "US",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlHorreyaTV.us": {
+          "name": "Al Horreya TV (1080p)",
+          "country": "US",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlkalemaTV.us": {
+          "name": "Alkalema TV (1080p)",
+          "country": "US",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlkarmaTVAustralia.us": {
+          "name": "Alkarma TV Australia (1080p)",
+          "country": "US",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlkarmaTVFamily.us": {
+          "name": "Alkarma TV Family (1080p) [Not 24/7]",
+          "country": "US",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlkarmaTVMiddleEast.us": {
+          "name": "Alkarma TV Middle East (1080p) [Not 24/7]",
+          "country": "US",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlkarmaTVNorthAmericaCanada.us": {
+          "name": "Alkarma TV North America & Canada (1080p) [Not 24/7]",
+          "country": "US",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlkarmaTVPraise.us": {
+          "name": "Alkarma TV Praise (720p) [Not 24/7]",
+          "country": "US",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlkarmaTVTalmazaDiscipleship.us": {
+          "name": "Alkarma TV Talmaza Discipleship (1080p) [Not 24/7]",
+          "country": "US",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlkarmaTVYouthEnglish.us": {
+          "name": "Alkarma TV Youth & English (1080p) [Not 24/7]",
+          "country": "US",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlmagdTVMiddleEast.us": {
+          "name": "Almagd TV Middle East (1080p) [Not 24/7]",
+          "country": "US",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlmagdTVNorthAmerica.us": {
+          "name": "Almagd TV North America (1080p)",
+          "country": "US",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "BabyFirst.us": {
+          "name": "BabyFirst (720p)",
+          "country": "US",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ElbesharaGTV.us": {
+          "name": "Elbeshara GTV (1080p) [Not 24/7]",
+          "country": "US",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "InvestigationDiscoveryEurope.us": {
+          "name": "Investigation Discovery Europe (1080p)",
+          "country": "US",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "LLBNTVArabic.us": {
+          "name": "LLBN TV Arabic (480p)",
+          "country": "US",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "LogosTV.us": {
+          "name": "Logos TV (United States) (1080p) [Not 24/7]",
+          "country": "US",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MBC1USA.us": {
+          "name": "MBC 1 USA (1080p) [Geo-blocked]",
+          "country": "US",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MBC3USA.us": {
+          "name": "MBC 3 USA (1080p) [Geo-blocked]",
+          "country": "US",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MBCDramaUSA.us": {
+          "name": "MBC Drama USA (1080p)",
+          "country": "US",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MBCMasrUSA.us": {
+          "name": "MBC Masr USA (1080p)",
+          "country": "US",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MuslimNetworkTV.us": {
+          "name": "Muslim Network TV",
+          "country": "US",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "NewsoftheWorld.us": {
+          "name": "News of the World Arabic (720p)",
+          "country": "US",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "ZarinTV.us": {
+          "name": "Zarin TV (1080p)",
+          "country": "US",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AICTV.ye": {
+          "name": "AIC TV (576p)",
+          "country": "YE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AdenTV.ye": {
+          "name": "Aden TV (1080p)",
+          "country": "YE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlHawyah.ye": {
+          "name": "Al-Hawyah (576p)",
+          "country": "YE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlMasirah.ye": {
+          "name": "Al Masirah (720p) [Not 24/7]",
+          "country": "YE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlMasirahMubacher.ye": {
+          "name": "Al Masirah Mubacher (642p) [Not 24/7]",
+          "country": "YE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "AlSahatTV.ye": {
+          "name": "Al-Sahat TV (720p)",
+          "country": "YE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "YemenShababChannel.ye": {
+          "name": "Yemen Shabab Channel (576p)",
+          "country": "YE",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "YemenTodayTV.ye": {
+          "name": "Yemen Today TV (480p)",
+          "country": "YE",
+          "verification": "awaiting-broadcaster-permission"
+        }
+      }
+    }
+  }
+}

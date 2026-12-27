@@ -1,0 +1,34 @@
+name: Refresh public catalog
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: publish-public-catalog
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify catalog failure handling
+        run: python3 -m unittest discover -s tests
+      - name: Refresh rights review queue
+        run: python3 scripts/discover.py
+        continue-on-error: true
+      - name: Probe reviewed sources
+        id: probe
+        continue-on-error: true
+        run: python3 scripts/update.py
+      - name: Commit health and last working directory
+        run: |
+          git config user.name "W8k catalog"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- sources/candidates.json public/catalog.json public/channels.m3u public/health.json
+          if ! git diff --cached --quiet; then git commit -m "Refresh public catalog"; git push; fi
+      - name: Flag incomplete refresh
+        if: steps.probe.outcome == 'failure'
+        run: exit 1
