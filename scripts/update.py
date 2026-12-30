@@ -11,7 +11,7 @@ from urllib.parse import urljoin, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'public'
 FEED = 'https://streaming.media.ccc.de/streams/v2.json'
-HOSTS = {'streaming.media.ccc.de', 'cdn.c3voc.de', 'media.w3.org', 'htvint.mada.ps', 'htvmada.mada.ps'}
+HOSTS = {'shabab.showtv.ps', 'streaming.media.ccc.de', 'cdn.c3voc.de', 'media.w3.org', 'htvint.mada.ps', 'htvmada.mada.ps'}
 
 
 def permitted(url):
@@ -24,6 +24,16 @@ def request(url, size=1024 * 1024, head=False, sample=False, redirects=3):
     if not permitted(url):
         raise ValueError('unreviewed-host')
     args = ['curl', '--silent', '--fail', '--max-time', '12', ]
+    if sample and urlsplit(url).hostname == 'shabab.showtv.ps':
+        # The live origin closes range requests. Stop after a bounded TS sample.
+        with subprocess.Popen(args + [url], stdout=subprocess.PIPE) as stream:
+            try:
+                data = stream.stdout.read(2048)
+            finally:
+                stream.stdout.close()
+                if stream.poll() is None:
+                    stream.terminate()
+        return data
     if head:
         args += ['--head']
     else:
@@ -150,7 +160,8 @@ def main():
     for row in accepted:
         if row['kind']=='live':
             title=' '.join(row['title'].splitlines())
-            lines.extend([f'#EXTINF:-1 tvg-id="{row.get("epgId","")}",{title}',row['url']])
+            logo = f' tvg-logo="{row["poster"]}"' if row.get('poster','').startswith('https://') else ''
+            lines.extend([f'#EXTINF:-1 tvg-id="{row.get("epgId","")}"{logo},{title}',row['url']])
     write('channels.m3u','\n'.join(lines)+'\n')
     print(f'{len(accepted)} items, {sum(r["failures"]==0 for r in report.values())} probes passed')
 

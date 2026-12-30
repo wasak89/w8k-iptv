@@ -1,7 +1,41 @@
 {
   "version": 1,
-  "updated": "2026-12-30T20:03:39.654081+00:00",
+  "updated": "2026-12-30T20:12:09.870135+00:00",
   "items": [
+    {
+      "id": "shabab-ps-1",
+      "kind": "live",
+      "title": "Quran Shabab",
+      "titleAr": "قرآن شباب",
+      "country": "PS",
+      "language": "ar",
+      "genre": "Religion",
+      "genreAr": "دينية",
+      "source": "https://shababfm.ps/shabab-ar/31100/",
+      "terms": "https://shababfm.ps/shabab-ar/31100/",
+      "status": "approved-personal-player",
+      "url": "https://shabab.showtv.ps/shabab/fkJtYD2sJQ/1.m3u8",
+      "poster": "https://shababfm.ps/wp-content/uploads/2022/12/Shabab-Quran-1.png",
+      "quality": "1920x1080",
+      "epgId": "shabab-ps-1"
+    },
+    {
+      "id": "shabab-ps-2",
+      "kind": "live",
+      "title": "Shabab FM Palestine",
+      "titleAr": "شباب إف إم – فلسطين",
+      "country": "PS",
+      "language": "ar",
+      "genre": "General",
+      "genreAr": "عامة",
+      "source": "https://shababfm.ps/shabab-ar/31100/",
+      "terms": "https://shababfm.ps/shabab-ar/31100/",
+      "status": "approved-personal-player",
+      "url": "https://shabab.showtv.ps/shabab/fkJtYD2sJQ/2.m3u8",
+      "poster": "https://shababfm.ps/wp-content/uploads/2022/12/Shabab-TV-1.png",
+      "quality": "1920x1080",
+      "epgId": "shabab-ps-2"
+    },
     {
       "id": "peach-bbb",
       "kind": "movie",

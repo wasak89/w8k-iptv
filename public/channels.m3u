@@ -1,1 +1,5 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="shabab-ps-1" tvg-logo="https://shababfm.ps/wp-content/uploads/2022/12/Shabab-Quran-1.png",Quran Shabab
+https://shabab.showtv.ps/shabab/fkJtYD2sJQ/1.m3u8
+#EXTINF:-1 tvg-id="shabab-ps-2" tvg-logo="https://shababfm.ps/wp-content/uploads/2022/12/Shabab-TV-1.png",Shabab FM Palestine
+https://shabab.showtv.ps/shabab/fkJtYD2sJQ/2.m3u8

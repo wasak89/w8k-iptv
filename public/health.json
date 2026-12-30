@@ -1,19 +1,29 @@
 {
   "peach-bbb": {
     "failures": 0,
-    "checked": "2026-12-30T20:03:39.654081+00:00",
-    "ms": 123
+    "checked": "2026-12-30T20:12:09.870135+00:00",
+    "ms": 154
   },
   "kolalnas-1": {
-    "failures": 4,
-    "checked": "2026-12-30T20:03:39.654081+00:00",
+    "failures": 6,
+    "checked": "2026-12-30T20:12:09.870135+00:00",
     "error": "http-22",
     "scope": "runner only"
   },
   "kolalnas-2": {
-    "failures": 4,
-    "checked": "2026-12-30T20:03:39.654081+00:00",
+    "failures": 6,
+    "checked": "2026-12-30T20:12:09.870135+00:00",
     "error": "http-22",
     "scope": "runner only"
+  },
+  "shabab-ps-2": {
+    "failures": 0,
+    "checked": "2026-12-30T20:12:09.870135+00:00",
+    "ms": 462
+  },
+  "shabab-ps-1": {
+    "failures": 0,
+    "checked": "2026-12-30T20:12:09.870135+00:00",
+    "ms": 396
   }
 }
