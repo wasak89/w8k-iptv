@@ -57,6 +57,36 @@ function grid(parent,list,limit=32){
     if((page+1)*limit<list.length)btn(r,t('التالي','Next'),()=>{page++;draw();$('.tile')?.focus()});
   }
 }
+// Full-page links only. Never pass these sites or imported data to AVPlay as streams.
+const officialPages=[
+  ['الجزيرة','Al Jazeera','https://www.aljazeera.net/video/live/'],
+  ['الجزيرة مباشر','Al Jazeera Mubasher','https://www.aljazeera.net/video/live/الجزيرة-مباشر'],
+  ...[
+    ['العراقية العامة','Al Iraqiya General','iraqia-general-1'],
+    ['العراقية الإخبارية','Al Iraqiya News','iraqi-news-1'],
+    ['العراقية الرياضية','Al Iraqiya Sports','iraqi-sports'],
+    ['العراقية الكردية','Al Iraqiya Kurdish','iraqi-kurdish-1'],
+    ['العراقية السريانية','Al Iraqiya Syriac','syriac'],
+    ['العراقية التركمانية','Al Iraqiya Turkmen','turkmen-1']
+  ].map(([ar,en,path])=>[ar,en,'https://imn.iq/ar/channels/'+path])
+];
+function openOfficial(address){
+  const url=new URL(address).href;
+  const failed=()=>toast(t('تعذّر فتح متصفح التلفزيون','Could not open TV browser'));
+  if(!window.tizen){window.open(url,'_blank','noopener,noreferrer');return}
+  try{
+    const view=new tizen.ApplicationControl('http://tizen.org/appcontrol/operation/view',url);
+    tizen.application.launchAppControl(view,null,()=>{},failed);
+  }catch{failed()}
+}
+function officialLinks(parent){
+  const matches=officialPages.filter(row=>Core.norm(row.slice(0,2).join(' ')).includes(Core.norm(query)));
+  if(!matches.length)return false;
+  parent.append(el('h2',t('البث الرسمي في متصفح التلفزيون','Official broadcasts in the TV browser')));
+  const links=el('div','','grid official');parent.append(links);
+  for(const [ar,en,url] of matches)btn(links,t(ar,en)+' ↗',()=>openOfficial(url));
+  return true;
+}
 function draw(){
   navigation();const v=$('#view');v.replaceChildren();
   if(editing){sourceForm(v,editing===true?null:editing);return}
@@ -65,6 +95,7 @@ function draw(){
   if(section==='home'){
     const f=items.find(i=>i.id==='peach-bbb');
     if(f){const hero=el('article','','hero');hero.append(el('span',t('فيلم مختار','Featured film'),'eyebrow'),el('h1',title(f)),el('p',description(f)));btn(hero,t('▶  مشاهدة الفيلم','▶  Watch film'),()=>detail(f),'primary');v.append(hero)}
+    officialLinks(v);
     for(const k of ['resume','live','movie']){
       const list=k==='resume'?historyIds.map(id=>byId.get(id)).filter(i=>i&&positions[i.id]):items.filter(i=>i.kind===k);
       if(list.length){v.append(el('h2',label(k)));grid(v,list.slice(0,4))}
@@ -77,7 +108,11 @@ function draw(){
   if(section==='guide'){guideView(v);return}
   if(['search','live','movie','series'].includes(section)){
     const input=el('input');input.type='search';input.placeholder=t('بحث بالاسم أو البلد أو التصنيف','Search by title, country or genre');input.ariaLabel=input.placeholder;input.value=query;v.append(input);
-    const result=el('div');v.append(result);const render=()=>{result.replaceChildren();grid(result,listFor())};input.oninput=()=>{query=input.value;page=0;render()};render();
+    const result=el('div');v.append(result);const render=()=>{result.replaceChildren();
+      const linked=(section==='live'||section==='search')&&officialLinks(result);
+      const list=listFor();
+      if(linked&&list.length)result.append(el('h2',t('داخل التطبيق','In-app playback')));
+      if(!linked||list.length)grid(result,list)};input.oninput=()=>{query=input.value;page=0;render()};render();
   }else grid(v,listFor());
 }
 async function detail(i){
@@ -166,7 +201,7 @@ function settings(v){
   const box=el('div','','panel');v.append(box);btn(box,lang==='ar'?'English':'العربية',()=>{lang=lang==='ar'?'en':'ar';save('lang',lang);draw();$('#view button').focus()});
   const addr=field(box,t('رابط الفهرس العام','Public catalog URL'),'url',feed);
   btn(box,t('حفظ وفحص التحديث','Save and check for update'),async()=>{const value=addr.value.trim();if(value){const u=new URL(Core.url(value));if(u.search||u.hash)throw Error('public URL');await cloud(u.href)}feed=value;save('feed',feed);draw();$('#view button').focus();toast(t('تم الحفظ','Saved'))});
-  box.append(el('p',t('آخر تحديث للفهرس','Catalog updated')+' · '+new Date(catalog.updated).toLocaleString(lang,{timeZone:'Europe/London'})),el('small','W8k IPTV · 0.1.2'));
+  box.append(el('p',t('آخر تحديث للفهرس','Catalog updated')+' · '+new Date(catalog.updated).toLocaleString(lang,{timeZone:'Europe/London'})),el('small','W8k IPTV · 0.1.3'));
 }
 function guideView(v){
   const now=Date.now(), day=d=>new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London'}).format(d);

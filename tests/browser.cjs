@@ -21,6 +21,19 @@ const path=require('node:path');
     assert.equal(await p.locator('nav button').count(),11);assert.equal(await p.locator('html').getAttribute('dir'),'rtl');
     await p.locator('nav button').first().focus();await p.keyboard.press('ArrowDown');await p.keyboard.press('Enter');
     assert.equal(await p.locator('#view h1').textContent(),'القنوات المباشرة');
+    assert.equal(await p.locator('.official button').count(),8);
+    await p.evaluate(()=>{
+      window.opened=[];
+      window.tizen={ApplicationControl:class{constructor(op,url){this.op=op;this.url=url}},
+        application:{launchAppControl(c){opened.push(c.url)}}};
+    });
+    await p.getByRole('searchbox').fill('الجزيرة');
+    assert.equal(await p.locator('.official button').count(),2);
+    await p.locator('.official button').first().press('Enter');
+    await p.getByRole('searchbox').fill('العراقية العامة');
+    await p.locator('.official button').press('Enter');
+    assert.deepEqual(await p.evaluate(()=>{delete window.tizen;return opened}),[
+      'https://www.aljazeera.net/video/live/','https://imn.iq/ar/channels/iraqia-general-1']);
     await p.locator('nav button').nth(10).click();await p.getByRole('button',{name:'English',exact:true}).click();assert.equal(await p.locator('html').getAttribute('dir'),'ltr');
     let broken=false;
     await p.route('https://provider.invalid/**',route=>{
