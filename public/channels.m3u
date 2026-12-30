@@ -1,11 +1,1 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="1f2ddfbc-7e8c-5af7-b018-ccdac5b7f5c2",40C3: Model Citizens · access
-https://cdn.c3voc.de/hls/s1/native_hd.m3u8
-#EXTINF:-1 tvg-id="b36c394a-f75a-5c20-9f04-790d25d8144e",40C3: Model Citizens · distribute
-https://cdn.c3voc.de/hls/s2/native_hd.m3u8
-#EXTINF:-1 tvg-id="fa2ed1b0-f982-59b5-88c5-34f18bfca97d",40C3: Model Citizens · fork
-https://cdn.c3voc.de/hls/s3/native_hd.m3u8
-#EXTINF:-1 tvg-id="ccbea4db-856e-5f8f-9b2a-3876a6614009",40C3: Model Citizens · inspect
-https://cdn.c3voc.de/hls/s4/native_hd.m3u8
-#EXTINF:-1 tvg-id="ce637ba3-bf74-5fab-b95f-b92a8b0c4903",40C3: Model Citizens · modify
-https://cdn.c3voc.de/hls/s5/native_hd.m3u8

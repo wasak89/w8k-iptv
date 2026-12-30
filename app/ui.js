@@ -165,7 +165,7 @@ function settings(v){
   const box=el('div','','panel');v.append(box);btn(box,lang==='ar'?'English':'العربية',()=>{lang=lang==='ar'?'en':'ar';save('lang',lang);draw();$('#view button').focus()});
   const addr=field(box,t('رابط الفهرس العام','Public catalog URL'),'url',feed);
   btn(box,t('حفظ وفحص التحديث','Save and check for update'),async()=>{const value=addr.value.trim();if(value){const u=new URL(Core.url(value));if(u.search||u.hash)throw Error('public URL');await cloud(u.href)}feed=value;save('feed',feed);draw();$('#view button').focus();toast(t('تم الحفظ','Saved'))});
-  box.append(el('p',t('آخر تحديث للفهرس','Catalog updated')+' · '+new Date(catalog.updated).toLocaleString(lang,{timeZone:'Europe/London'})),el('small','W8k IPTV · 0.1.0'));
+  box.append(el('p',t('آخر تحديث للفهرس','Catalog updated')+' · '+new Date(catalog.updated).toLocaleString(lang,{timeZone:'Europe/London'})),el('small','W8k IPTV · 0.1.1'));
 }
 function guideView(v){
   const now=Date.now(), day=d=>new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London'}).format(d);

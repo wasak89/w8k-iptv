@@ -14,6 +14,8 @@ args.add_argument('--feed',default='')
 args.add_argument('--profile')
 opt=args.parse_args()
 if not opt.feed:
+    opt.feed=json.loads((root/'app/catalog.js').read_text().split('const DEFAULT_FEED=')[-1].strip().rstrip(';'))
+if not opt.feed:
     binding=root/'dist/feed-url.txt'
     if binding.is_file():opt.feed=binding.read_text().strip()
 if opt.feed and not re.fullmatch(r'https://[a-zA-Z0-9.-]+/[a-zA-Z0-9_./-]+',opt.feed):
@@ -38,6 +40,13 @@ for js in stage.glob('*.js'):
 if opt.profile:
     cli=root/'.tools/tizen-studio/tools/ide/bin/tizen'
     subprocess.run([str(cli),'package','-t','wgt','-s',opt.profile,'-o',str(out),'--',str(stage)],check=True)
+    signed=out/'W8k IPTV.wgt'
+    with zipfile.ZipFile(signed) as z:
+        if z.testzip() or not {'author-signature.xml','signature1.xml'} <= set(z.namelist()):
+            raise SystemExit('Invalid signed widget')
+        if z.read('catalog.js') != bootstrap.encode():
+            raise SystemExit('Catalog mismatch')
+    signed.replace(out/'W8k-IPTV.wgt')
 else:
     archive=out/'W8k-IPTV-unsigned.wgt'
     with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED) as z:

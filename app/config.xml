@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<widget xmlns="http://www.w3.org/ns/widgets" xmlns:tizen="http://tizen.org/ns/widgets" id="https://w8k.local/iptv" version="0.1.0" viewmodes="maximized">
+<widget xmlns="http://www.w3.org/ns/widgets" xmlns:tizen="http://tizen.org/ns/widgets" id="https://w8k.local/iptv" version="0.1.1" viewmodes="maximized">
   <tizen:application id="W8kMediaTV.W8kIPTV" package="W8kMediaTV" required_version="9.0"/>
   <name>W8k IPTV</name><content src="index.html"/><icon src="assets/icon.png"/>
   <access origin="*" subdomains="true"/>
