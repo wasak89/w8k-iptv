@@ -14,6 +14,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Verify catalog failure handling
         run: python3 -m unittest discover -s tests
       - name: Refresh rights review queue
@@ -28,7 +30,11 @@ jobs:
           git config user.name "W8k catalog"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -- sources/candidates.json public/catalog.json public/channels.m3u public/health.json
-          if ! git diff --cached --quiet; then git commit -m "Refresh public catalog"; git push; fi
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh public catalog"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
       - name: Flag incomplete refresh
         if: steps.probe.outcome == 'failure'
         run: exit 1
