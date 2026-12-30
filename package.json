@@ -1,0 +1,7 @@
+{
+  "name":"w8k-iptv",
+  "private":true,
+  "version":"0.1.1",
+  "scripts":{"typecheck":"tsc -p tsconfig.json","build":"tsc -p tsconfig.json && python3 scripts/build.py","test":"node tests/browser.cjs && python3 -m unittest discover -s tests"},
+  "devDependencies":{"typescript":"5.9.3","playwright":"1.62.1"}
+}

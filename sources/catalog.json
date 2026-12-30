@@ -1,0 +1,72 @@
+{
+  "items": [
+    {
+      "id": "peach-bbb",
+      "kind": "movie",
+      "title": "Big Buck Bunny",
+      "titleAr": "بيغ باك باني",
+      "description": "A gentle forest rabbit devises a plan to outwit three troublesome rodents.",
+      "descriptionAr": "يضع أرنب الغابة الوديع خطة لمواجهة ثلاثة قوارض مشاكسة.",
+      "year": 2008,
+      "duration": 596,
+      "genre": "Animation",
+      "genreAr": "رسوم متحركة",
+      "language": "zxx",
+      "country": "NL",
+      "credit": "© 2008 Blender Foundation · www.bigbuckbunny.org · CC BY 3.0",
+      "poster": "assets/bunny.jpg",
+      "source": "https://peach.blender.org/download/",
+      "terms": "https://peach.blender.org/about/",
+      "status": "approved",
+      "url": "https://media.w3.org/2010/05/bunny/movie.mp4"
+    },
+    {
+      "id": "kolalnas-1",
+      "kind": "live",
+      "title": "Kol Alnas TV 1",
+      "titleAr": "تلفزيون كل الناس 1",
+      "country": "PS",
+      "language": "ar",
+      "genre": "General",
+      "genreAr": "عامة",
+      "source": "https://kolalnastv.com/live/",
+      "terms": "https://kolalnastv.com/live/",
+      "status": "approved-personal-player",
+      "url": "https://htvint.mada.ps/kolalnas/index.m3u8"
+    },
+    {
+      "id": "kolalnas-2",
+      "kind": "live",
+      "title": "Kol Alnas TV 2",
+      "titleAr": "تلفزيون كل الناس 2",
+      "country": "PS",
+      "language": "ar",
+      "genre": "General",
+      "genreAr": "عامة",
+      "source": "https://kolalnastv.com/live/",
+      "terms": "https://kolalnastv.com/live/",
+      "status": "approved-personal-player",
+      "url": "https://htvmada.mada.ps:4443/kolalnas2/index.m3u8"
+    }
+  ],
+  "pending": [
+    {
+      "name": "العراقية",
+      "country": "IQ",
+      "source": "https://news.imn.iq/live.html",
+      "status": "external player permission unconfirmed"
+    },
+    {
+      "name": "SAT-7 Arabic",
+      "country": "EG / LB",
+      "source": "https://sat7.org/our-channels/channel-overview/sat-7-arabic/",
+      "status": "external player permission unconfirmed"
+    },
+    {
+      "name": "Islam Channel",
+      "country": "GB",
+      "source": "https://islamchannel.tv/watch-anytime-anywhere/",
+      "status": "external player permission unconfirmed"
+    }
+  ]
+}
