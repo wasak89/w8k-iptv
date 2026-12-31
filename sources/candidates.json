@@ -1,7 +1,7 @@
 {
   "feeds": {
     "countries/iq.m3u": {
-      "checked": "2026-12-30T23:48:45.805749+00:00",
+      "checked": "2026-12-31T06:32:46.355923+00:00",
       "items": {
         "ABNsat.iq": {
           "name": "ABNsat (720p)",
@@ -211,7 +211,7 @@
       }
     },
     "languages/ara.m3u": {
-      "checked": "2026-12-30T23:48:45.932812+00:00",
+      "checked": "2026-12-31T06:32:46.521897+00:00",
       "items": {
         "ABNsat.iq": {
           "name": "ABNsat (720p)",
@@ -1149,7 +1149,7 @@
           "verification": "awaiting-broadcaster-permission"
         },
         "OneTV.lb": {
-          "name": "One TV (720p) [Not 24/7]",
+          "name": "One TV (1080p)",
           "country": "LB",
           "verification": "awaiting-broadcaster-permission"
         },
