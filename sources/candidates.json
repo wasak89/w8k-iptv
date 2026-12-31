@@ -1,7 +1,7 @@
 {
   "feeds": {
     "countries/iq.m3u": {
-      "checked": "2026-12-31T06:32:46.355923+00:00",
+      "checked": "2026-12-31T19:55:06.613478+00:00",
       "items": {
         "ABNsat.iq": {
           "name": "ABNsat (720p)",
@@ -211,7 +211,7 @@
       }
     },
     "languages/ara.m3u": {
-      "checked": "2026-12-31T06:32:46.521897+00:00",
+      "checked": "2026-12-31T19:55:06.653884+00:00",
       "items": {
         "ABNsat.iq": {
           "name": "ABNsat (720p)",
@@ -735,11 +735,6 @@
         },
         "DubaiTVInternational.ae": {
           "name": "Dubai TV International (1080p)",
-          "country": "AE",
-          "verification": "awaiting-broadcaster-permission"
-        },
-        "FujairahTV.ae": {
-          "name": "Fujairah TV (720p)",
           "country": "AE",
           "verification": "awaiting-broadcaster-permission"
         },
