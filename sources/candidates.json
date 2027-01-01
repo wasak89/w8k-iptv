@@ -1,7 +1,7 @@
 {
   "feeds": {
     "countries/iq.m3u": {
-      "checked": "2027-01-01T07:01:50.685427+00:00",
+      "checked": "2027-01-01T19:55:33.134421+00:00",
       "items": {
         "ABNsat.iq": {
           "name": "ABNsat (720p)",
@@ -188,6 +188,11 @@
           "country": "IQ",
           "verification": "awaiting-broadcaster-permission"
         },
+        "KurdistanTV.iq": {
+          "name": "Kurdistan TV (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
         "Kurdsat.iq": {
           "name": "Kurdsat (1080p)",
           "country": "IQ",
@@ -195,11 +200,6 @@
         },
         "KurdsatNews.iq": {
           "name": "Kurdsat News (1080p)",
-          "country": "IQ",
-          "verification": "awaiting-broadcaster-permission"
-        },
-        "MBCIraq.iq": {
-          "name": "MBC Iraq (1080p)",
           "country": "IQ",
           "verification": "awaiting-broadcaster-permission"
         },
@@ -211,7 +211,7 @@
       }
     },
     "languages/ara.m3u": {
-      "checked": "2027-01-01T07:01:50.730529+00:00",
+      "checked": "2027-01-01T19:55:33.246590+00:00",
       "items": {
         "ABNsat.iq": {
           "name": "ABNsat (720p)",
@@ -335,6 +335,11 @@
         },
         "KarbalaDocumentary.iq": {
           "name": "Karbala Documentary",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "KurdistanTV.iq": {
+          "name": "Kurdistan TV (1080p)",
           "country": "IQ",
           "verification": "awaiting-broadcaster-permission"
         },
