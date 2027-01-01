@@ -1,7 +1,7 @@
 {
   "feeds": {
     "countries/iq.m3u": {
-      "checked": "2026-12-31T19:55:06.613478+00:00",
+      "checked": "2027-01-01T07:01:50.685427+00:00",
       "items": {
         "ABNsat.iq": {
           "name": "ABNsat (720p)",
@@ -188,11 +188,6 @@
           "country": "IQ",
           "verification": "awaiting-broadcaster-permission"
         },
-        "KurdistanTV.iq": {
-          "name": "Kurdistan TV (720p) [Not 24/7]",
-          "country": "IQ",
-          "verification": "awaiting-broadcaster-permission"
-        },
         "Kurdsat.iq": {
           "name": "Kurdsat (1080p)",
           "country": "IQ",
@@ -200,6 +195,11 @@
         },
         "KurdsatNews.iq": {
           "name": "Kurdsat News (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MBCIraq.iq": {
+          "name": "MBC Iraq (1080p)",
           "country": "IQ",
           "verification": "awaiting-broadcaster-permission"
         },
@@ -211,7 +211,7 @@
       }
     },
     "languages/ara.m3u": {
-      "checked": "2026-12-31T19:55:06.653884+00:00",
+      "checked": "2027-01-01T07:01:50.730529+00:00",
       "items": {
         "ABNsat.iq": {
           "name": "ABNsat (720p)",
@@ -338,11 +338,6 @@
           "country": "IQ",
           "verification": "awaiting-broadcaster-permission"
         },
-        "KurdistanTV.iq": {
-          "name": "Kurdistan TV (720p) [Not 24/7]",
-          "country": "IQ",
-          "verification": "awaiting-broadcaster-permission"
-        },
         "Kurdsat.iq": {
           "name": "Kurdsat (1080p)",
           "country": "IQ",
@@ -385,6 +380,11 @@
         },
         "UTV.iq": {
           "name": "UTV (Iraq) (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "Zagros24.iq": {
+          "name": "Zagros 24 (1080p)",
           "country": "IQ",
           "verification": "awaiting-broadcaster-permission"
         },
@@ -504,7 +504,7 @@
           "verification": "awaiting-broadcaster-permission"
         },
         "AlQuranAlKareemTV.sa": {
-          "name": "Al Quran Al Kareem TV (1080p)",
+          "name": "Al Quran Al Kareem TV (720p)",
           "country": "SA",
           "verification": "awaiting-broadcaster-permission"
         },
@@ -529,7 +529,7 @@
           "verification": "awaiting-broadcaster-permission"
         },
         "AlSunnahAlNabawiyahTV.sa": {
-          "name": "Al Sunnah Al Nabawiyah TV (1080p)",
+          "name": "Al Sunnah Al Nabawiyah TV (720p)",
           "country": "SA",
           "verification": "awaiting-broadcaster-permission"
         },
@@ -613,26 +613,6 @@
           "country": "SA",
           "verification": "awaiting-broadcaster-permission"
         },
-        "KSASports1.sa": {
-          "name": "KSA Sports 1 (1080p)",
-          "country": "SA",
-          "verification": "awaiting-broadcaster-permission"
-        },
-        "KSASports2.sa": {
-          "name": "KSA Sports 2 (1080p)",
-          "country": "SA",
-          "verification": "awaiting-broadcaster-permission"
-        },
-        "KSASports3.sa": {
-          "name": "KSA Sports 3 (1080p)",
-          "country": "SA",
-          "verification": "awaiting-broadcaster-permission"
-        },
-        "KSASports4.sa": {
-          "name": "KSA Sports 4 (1080p)",
-          "country": "SA",
-          "verification": "awaiting-broadcaster-permission"
-        },
         "LBC.sa": {
           "name": "LBC (576p)",
           "country": "SA",
@@ -670,6 +650,26 @@
         },
         "Maraya.sa": {
           "name": "Maraya (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MohammedAbdo.sa": {
+          "name": "Mohammed Abdo (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MoviesAction.sa": {
+          "name": "Movies Action (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "MoviesThriller.sa": {
+          "name": "Movies Thriller (1080p)",
+          "country": "SA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "NidaeAlIslamRadio.sa": {
+          "name": "Nidae AlIslam Radio (1080p)",
           "country": "SA",
           "verification": "awaiting-broadcaster-permission"
         },
