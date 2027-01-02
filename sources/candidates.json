@@ -1,7 +1,7 @@
 {
   "feeds": {
     "countries/iq.m3u": {
-      "checked": "2027-01-01T19:55:33.134421+00:00",
+      "checked": "2027-01-02T06:31:43.847840+00:00",
       "items": {
         "ABNsat.iq": {
           "name": "ABNsat (720p)",
@@ -10,11 +10,6 @@
         },
         "AVAMedia.iq": {
           "name": "AVA Media (1080p)",
-          "country": "IQ",
-          "verification": "awaiting-broadcaster-permission"
-        },
-        "AfaqTV.iq": {
-          "name": "Afaq TV",
           "country": "IQ",
           "verification": "awaiting-broadcaster-permission"
         },
@@ -203,6 +198,11 @@
           "country": "IQ",
           "verification": "awaiting-broadcaster-permission"
         },
+        "MBCIraq.iq": {
+          "name": "MBC Iraq (1080p)",
+          "country": "IQ",
+          "verification": "awaiting-broadcaster-permission"
+        },
         "AVAFamily.ir": {
           "name": "AVA Family (1080p)",
           "country": "IR",
@@ -211,15 +211,10 @@
       }
     },
     "languages/ara.m3u": {
-      "checked": "2027-01-01T19:55:33.246590+00:00",
+      "checked": "2027-01-02T06:31:44.008173+00:00",
       "items": {
         "ABNsat.iq": {
           "name": "ABNsat (720p)",
-          "country": "IQ",
-          "verification": "awaiting-broadcaster-permission"
-        },
-        "AfaqTV.iq": {
-          "name": "Afaq TV",
           "country": "IQ",
           "verification": "awaiting-broadcaster-permission"
         },
@@ -458,6 +453,11 @@
           "country": "EG",
           "verification": "awaiting-broadcaster-permission"
         },
+        "NileCinema.eg": {
+          "name": "Nile Cinema (576p)",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
         "NileDrama.eg": {
           "name": "Nile Drama (576p)",
           "country": "EG",
@@ -465,6 +465,11 @@
         },
         "NogoumFMTV.eg": {
           "name": "NogoumFMTV (672p) [Not 24/7]",
+          "country": "EG",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "PNCFood.eg": {
+          "name": "PNC Food (576p)",
           "country": "EG",
           "verification": "awaiting-broadcaster-permission"
         },
@@ -898,16 +903,6 @@
           "country": "KW",
           "verification": "awaiting-broadcaster-permission"
         },
-        "MarinaTV.kw": {
-          "name": "Marina TV (1080p)",
-          "country": "KW",
-          "verification": "awaiting-broadcaster-permission"
-        },
-        "RitmuTV.kw": {
-          "name": "Ritmu TV",
-          "country": "KW",
-          "verification": "awaiting-broadcaster-permission"
-        },
         "BahrainInternational.bh": {
           "name": "Bahrain International (720p) [Not 24/7]",
           "country": "BH",
@@ -1010,6 +1005,11 @@
         },
         "QatarTelevision2.qa": {
           "name": "Qatar Television 2 (1080p)",
+          "country": "QA",
+          "verification": "awaiting-broadcaster-permission"
+        },
+        "beINSports.qa": {
+          "name": "beIN Sports (1080p)",
           "country": "QA",
           "verification": "awaiting-broadcaster-permission"
         },
@@ -1303,11 +1303,6 @@
           "country": "DZ",
           "verification": "awaiting-broadcaster-permission"
         },
-        "ElwataniaTV.dz": {
-          "name": "Elwatania TV (1080i)",
-          "country": "DZ",
-          "verification": "awaiting-broadcaster-permission"
-        },
         "TV2.dz": {
           "name": "TV2 (Algeria) (1080p)",
           "country": "DZ",
@@ -1493,11 +1488,6 @@
           "country": "EH",
           "verification": "awaiting-broadcaster-permission"
         },
-        "ERiTV1.er": {
-          "name": "ERi-TV 1 (576p)",
-          "country": "ER",
-          "verification": "awaiting-broadcaster-permission"
-        },
         "France24.fr": {
           "name": "France 24 Arabic (1080p)",
           "country": "FR",
@@ -1653,16 +1643,6 @@
           "country": "NG",
           "verification": "awaiting-broadcaster-permission"
         },
-        "GodStandsKidsClubTV.pk": {
-          "name": "God Stands Kids Club TV Arabic",
-          "country": "PK",
-          "verification": "awaiting-broadcaster-permission"
-        },
-        "GodStandsTV.pk": {
-          "name": "God Stands TV Arabic",
-          "country": "PK",
-          "verification": "awaiting-broadcaster-permission"
-        },
         "RTArabic.ru": {
           "name": "RT Arabic (1080p) [Geo-blocked]",
           "country": "RU",
@@ -1750,11 +1730,6 @@
         },
         "BBCArabic.uk": {
           "name": "BBC Arabic (720p)",
-          "country": "UK",
-          "verification": "awaiting-broadcaster-permission"
-        },
-        "DisneyChannelEMEA.uk": {
-          "name": "Disney Channel EMEA (576p)",
           "country": "UK",
           "verification": "awaiting-broadcaster-permission"
         },
@@ -1880,11 +1855,6 @@
         },
         "ElbesharaGTV.us": {
           "name": "Elbeshara GTV (1080p) [Not 24/7]",
-          "country": "US",
-          "verification": "awaiting-broadcaster-permission"
-        },
-        "LLBNTVArabic.us": {
-          "name": "LLBN TV Arabic (480p)",
           "country": "US",
           "verification": "awaiting-broadcaster-permission"
         },
